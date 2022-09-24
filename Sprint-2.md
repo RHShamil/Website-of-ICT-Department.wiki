@@ -1,10 +1,15 @@
 In the first we will complete 5 things. We have to complete the tasks by 20 September, 2022. We will complete other tasks like marging, documentation, updating SRS within 21-26 September.
 
 Fahim i. News
+
 Mahan i. Admin
+
 Farah i. Publications
+
 Farhad i. Notification & Notice
+
 Shamil i. Documenting the works
+
 Information Updates/Reminders
 
 =============================
