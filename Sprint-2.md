@@ -1,4 +1,4 @@
-In the first we will complete 5 things. We have to complete the tasks by 20 September, 2022. We will complete other tasks like marging, documentation, updating SRS within 21-26 September.
+In the 2nd sprint we will complete 5 things. We have to complete the tasks by 15 October, 2022. We will complete other tasks like marging, documentation, updating SRS within 16--20 October.
 
 Fahim i. News
 
