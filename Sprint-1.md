@@ -53,19 +53,13 @@ Actions
 6. Create About us page.
 7. Do other frontend designs.
 
-Action       Allocated team member(s)     deadline
-
-Action-1       SH                        20/09/2022 
-
-Action-2       MC                        20/09/2022 
-
-Action-3       MC                        20/09/2022 
-
-Action-4       SH                        20/09/2022 
-
-Action-5       MF                        20/09/2022
-
-Action-6       FI                        20/09/2022
-
-Action-7       FJ                        20/09/2022
+|Action     |  Allocated team member(s) |    deadline  |
+|-----------|---------------------------|--------------|
+|Action-1   |   SH                      |  20/09/2022  |
+|Action-2   |    MC                     |   20/09/2022 |
+|Action-3   |    MC                     |   20/09/2022 |
+|Action-4   |    SH                     |   20/09/2022 |
+|Action-5   |    MF                     |   20/09/2022 |
+|Action-6   |    FI                     |   20/09/2022 |
+|Action-7   |    FJ                     |   20/09/2022 |
 
