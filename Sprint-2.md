@@ -33,7 +33,7 @@ of the usage, advantages and disadvantages) for source code
 level documentation.
 
 # **##Meeting Minutes**
-Date/Location: 23-Sept-2022, Discord Voice chat
+Date/Location: 29-Sept-2022, Discord Voice chat
 Attendees: Mahan(MC), Farhad(FJ), Farah(FI), Fahim(MF), Shamil(SH)
 Start Time: 9.30 pm
 End Time: 11.00 pm
